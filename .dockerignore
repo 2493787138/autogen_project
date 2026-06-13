@@ -1,0 +1,15 @@
+# local venvs
+.venv/
+venv/
+env/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# git & ide
+.git/
+.vscode/
+.idea/
+.DS_Store
